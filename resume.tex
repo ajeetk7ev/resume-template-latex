@@ -1,0 +1,187 @@
+%-------------------------
+% Resume in LaTeX
+% Author: Adapted for Ajeet Kumar
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom resume commands
+%-------------------------
+\newcommand{\resumeItem}[1]{\item[\textbullet] \small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProject}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\small #2} \\
+    \end{tabular*}\vspace{-6pt}
+    #3
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+%-------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Ajeet Kumar} \\ \vspace{6pt}
+    \small \faPhone\ ~ +91-6201156795 \quad  \quad
+    \href{mailto:ajeetk8568@gmail.com}{\faEnvelope\ ~ ajeetk8568@gmail.com} \quad  \quad
+    \href{https://www.linkedin.com/in/ajeet-kumar-98b305259/}{\faLinkedin\ ~ linkedin.com/in/ajeet-kumar-98b305259} \\
+    \href{https://github.com/ajeetk7ev}{\faGithub\ ~ github.com/ajeetk7ev} \quad
+    \raisebox{-0.25\height}{\includegraphics[height=10pt]{leetcode.png}}~\href{https://leetcode.com/u/ajeet_kumar1234/}{leetcode.com/u/ajeet\_kumar1234}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Development Engineer (SDE) Intern}{Feb 2026 -- Present}
+{TestUnity | Hybrid}
+
+\resumeItemListStart
+\resumeItem{Developing a scalable cross-platform product mobile application using React Native for Android and iOS.}
+\resumeItem{Building and maintaining RESTful APIs using Node.js, Express.js, and MongoDB.}
+\resumeItem{Implementing global state management using Redux for predictable and efficient application state handling.}
+\resumeItem{Designing authentication flows and integrating secure API communication between mobile and backend systems.}
+\resumeItem{Debugging production issues, optimizing API performance, and improving overall app stability.}
+\resumeItem{Collaborating in an agile environment to deliver user-centric product features from development to deployment.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProject
+{CodeOwl – AI-Powered GitHub Code Review Platform}
+{\faLink\ \href{https://codeowl-vert.vercel.app/}{Live} \quad 
+ \faGithub\ \href{https://github.com/ajeetk7ev/CodeOwl-AI-CodeReviewer}{GitHub}}
+{
+  \resumeItemListStart
+    \resumeItem{Built an AI-powered PR review system using RAG + Pinecone, reducing manual review effort by \textbf{60\%+}.}
+    \resumeItem{Implemented intelligent chunking and vector indexing, improving context retrieval accuracy by \textbf{50\%+}.}
+    \resumeItem{Designed an event-driven pipeline with GitHub Webhooks, Redis, and BullMQ, increasing responsiveness by \textbf{45\%}.}
+    \resumeItem{Containerized services using Docker, ensuring consistent deployments and reducing environment issues by \textbf{70\%}.}
+  \resumeItemListEnd
+  \textbf{Tech Stack:} React, TypeScript, Node.js, Express, MongoDB, Pinecone, OpenRouter, Redis, BullMQ, Docker
+}
+
+
+  \resumeProject
+  {CodeArena – Scalable Online Code Evaluation Platform}
+  {\faLink\ \href{https://code-arena-gray.vercel.app}{Live} \quad 
+   \faGithub\ \href{https://github.com/ajeetk7ev/CodeArena}{GitHub}}
+  {
+    \resumeItemListStart
+      \resumeItem{Built an online judge using a queue-based architecture to handle concurrent submissions efficiently.}
+      \resumeItem{Integrated Redis + BullMQ for async execution, improving throughput by \textbf{65\%}.}
+      \resumeItem{Reduced API latency by \textbf{55\%} by decoupling execution from request handling.}
+      \resumeItem{Implemented CI/CD and Dockerized services, reducing deployment time by \textbf{80\%}.}
+    \resumeItemListEnd
+    \textbf{Tech Stack:} Node.js, TypeScript, Socket.io, Redis, BullMQ, Docker, Judge0, Nginx, GitHub Actions
+  }
+
+  \resumeProject
+  {EduHub – AI-Powered Coding EdTech Platform}
+  {\faLink\ \href{https://edu-hub-coding-edtech-platform.vercel.app/}{Live} \quad 
+   \faGithub\ \href{https://github.com/ajeetk7ev/EduHub-Coding-EdtechPlatform}{GitHub}}
+  {
+    \resumeItemListStart
+      \resumeItem{Developed a role-based LMS platform for instructors and students with structured course workflows.}
+      \resumeItem{Optimized read-heavy APIs using Redis caching, reducing response times by \textbf{56\%–82\%}.}
+      \resumeItem{Improved critical endpoint latency from \textbf{1.6s→295ms} with safe cache invalidation.}
+    \resumeItemListEnd
+    \textbf{Tech Stack:} MERN, TypeScript, Redis, Zustand, Gemini AI, TailwindCSS, shadcn/ui
+  }
+
+
+
+\resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\resumeItemListStart
+  \resumeItem{\textbf{Languages:} C++, JavaScript, TypeScript, HTML, CSS}
+  \resumeItem{\textbf{Frontend:} React.js, Next.js, TailwindCSS, shadcn/ui, React-Redux, Redux-Toolkit, Zustand}
+  \resumeItem{\textbf{Backend:} Node.js, Express.js, Rest APIs, WebSocket, Socket.io, Redis, BullMQ}
+  \resumeItem{\textbf{DevOps \& Cloud:} CI/CD, Docker, Nginx, PM2, AWS EC2}
+  \resumeItem{\textbf{Database:} MongoDB, PostgreSQL, MySQL}
+  \resumeItem{\textbf{Tools/Platforms:} Git, GitHub, Prisma, Clerk}
+\resumeItemListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+  {Sri Venkateshwara College of Engineering and Technology, Andhra Pradesh}
+  {2022 -- 2026}
+  {B.Tech in Computer Science and Engineering (CSE)}
+  {CGPA: 8.3 / 10}
+
+\resumeSubHeadingListEnd
+
+
+\end{document}
